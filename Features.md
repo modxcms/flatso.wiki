@@ -1,3 +1,4 @@
 Theme features follow standard [MODX Themes format](https://github.com/modxcms/themes/wiki/Features).
 
  - [Hero](_hero)
+ - [Featured Posts](_featposts)
