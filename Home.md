@@ -9,3 +9,7 @@ MXT Template is the base framework of this theme.
 ```
 
 [View the MODX Themes Wiki for more information](https://github.com/modxcms/themes/wiki)
+
+---
+
+Currently only "**Page**" and "**Listings**" Templates are created. There are no plans to build a "**Gallery Template**".
