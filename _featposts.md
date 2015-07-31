@@ -8,9 +8,9 @@ It is called in the chunk `mxt.listing_aside_flatso`
 
 ```
     [[*fpost_ids:notempty=`
-    &lt;div class="aside--widget">
-        &lt;h3>[[++cc_featured_title]]</h3>
-        &lt;div class="aside--widget--inner">
+    <div class="aside--widget">
+        <h3>[[++cc_featured_title]]</h3>
+        <div class="aside--widget--inner">
             [[getResources?
             &parents=`-1`
           &resources=`[[*fpost_ids:is=`default`:then=`[[++mxt.default_fposts]]`:else=`[[*fpost_ids]]`]]`
