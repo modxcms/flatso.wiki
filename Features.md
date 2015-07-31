@@ -2,3 +2,4 @@ Theme features follow standard [MODX Themes format](https://github.com/modxcms/t
 
  - [Hero](_hero)
  - [Featured Posts](_featposts)
+ - [Listings](_listings)
