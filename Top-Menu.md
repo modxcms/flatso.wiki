@@ -6,6 +6,6 @@ The menu row template is located in chunk `tpl.nav-item_flatso`
 
 ---
 
-The **Mobile Navigation is also called in the `header` chunk and also uses the above `template`
+The **Mobile Navigation** is also called in the `header` chunk and also uses the above `template`
 
 It's markup is in this chunk `mobile-nav_flatso`
