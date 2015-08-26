@@ -8,7 +8,7 @@ MXT Template is the base framework of this theme.
 [[$mxt.[[*content_tpl]]_end_[[++mxt.theme]]]]
 ```
 
-[View the MODX Themes Wiki for more information](https://github.com/modxcms/themes/wiki)
+[View the MODX Themes Wiki for more information](https://github.com/modxcms/mxt/wiki)
 
 ---
 
